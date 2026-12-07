@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Valle del Potrero, La Marquesa</title>
+  <meta name="description" content="Dónde comer, dónde hospedarte y qué hacer en el Valle del Potrero, La Marquesa, Estado de México.">
+  <meta name="theme-color" content="#1d3329">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <a class="saltar" href="#vista">Ir al contenido</a>
+
+  <!-- Dos capas de fondo: una se desvanece mientras la otra aparece -->
+  <div class="fondo" aria-hidden="true">
+    <div class="capa" id="capa-a"></div>
+    <div class="capa" id="capa-b"></div>
+    <div class="velo"></div>
+  </div>
+
+  <header class="cabecera">
+    <a class="marca" href="#/">Valle del Potrero</a>
+    <nav id="migas" aria-label="Dónde estás"></nav>
+  </header>
+
+  <main id="vista" tabindex="-1" aria-live="polite"></main>
+
+  <footer class="pie">
+    <p>La Marquesa, Estado de México</p>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

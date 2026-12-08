@@ -1,0 +1,6 @@
+# Binario compilado
+/potrero
+
+# Archivos temporales de Go
+*.test
+*.out

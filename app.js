@@ -1,7 +1,6 @@
 "use strict";
 
 // La página no conoce secciones concretas: dibuja cualquier Nodo que mande el
-// backend (/api/sitio). Los botones nuevos se crean en contenido.go.
 
 const vista = document.getElementById("vista");
 const migas = document.getElementById("migas");
@@ -334,7 +333,7 @@ function render({ subir = true } = {}) {
 
 async function iniciar() {
 	try {
-		const respuesta = await fetch("/api/sitio");
+		const respuesta = await fetch("datos.json");
 		if (!respuesta.ok) throw new Error(respuesta.status);
 		datos = await respuesta.json();
 	} catch (e) {

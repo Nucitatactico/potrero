@@ -1,37 +1,41 @@
 <!doctype html>
-<html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Valle del Potrero, La Marquesa</title>
-  <meta name="description" content="Dónde comer, dónde hospedarte y qué hacer en el Valle del Potrero, La Marquesa, Estado de México.">
-  <meta name="theme-color" content="#1d3329">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css">
-</head>
-<body>
-  <a class="saltar" href="#vista">Ir al contenido</a>
+<html lang="es" data-tema="pino">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+		<title>Valle del Potrero, La Marquesa</title>
+		<meta name="description" content="Dónde comer, dónde hospedarte y cómo llegar al Valle del Potrero, parque ecoturístico en La Marquesa, Estado de México.">
+		<meta name="theme-color" content="#173F36">
+		<link rel="icon" href="/img/pina.webp" type="image/webp">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Source+Serif+4:opsz,wght@8..60,700;8..60,900&display=swap" rel="stylesheet">
+		<link rel="stylesheet" href="/style.css">
+	</head>
+	<body>
+		<a class="saltar" href="#vista">Ir al contenido</a>
 
-  <!-- Dos capas de fondo: una se desvanece mientras la otra aparece -->
-  <div class="fondo" aria-hidden="true">
-    <div class="capa" id="capa-a"></div>
-    <div class="capa" id="capa-b"></div>
-    <div class="velo"></div>
-  </div>
+		<!-- Dos capas de fondo: una se desvanece mientras la otra aparece -->
+		<div class="fondo" aria-hidden="true">
+			<div class="capa" id="capa-a"></div>
+			<div class="capa" id="capa-b"></div>
+			<div class="velo"></div>
+		</div>
 
-  <header class="cabecera">
-    <a class="marca" href="#/">Valle del Potrero</a>
-    <nav id="migas" aria-label="Dónde estás"></nav>
-  </header>
+		<header class="cabecera">
+			<a class="marca" href="#/" aria-label="Valle del Potrero, ir al inicio"><img id="logo-cabecera" alt="" width="272" height="96"></a>
+			<div id="selector" class="selector" role="radiogroup" aria-label="Línea de identidad" hidden></div>
+			<nav id="migas" aria-label="Dónde estás"></nav>
+		</header>
 
-  <main id="vista" tabindex="-1" aria-live="polite"></main>
+		<main id="vista" tabindex="-1" aria-live="polite"></main>
 
-  <footer class="pie">
-    <p>La Marquesa, Estado de México</p>
-  </footer>
+		<footer class="pie">
+			<nav id="redes" class="redes" aria-label="Redes sociales" hidden></nav>
+			<p id="frase" class="frase"></p>
+			<p>La Marquesa, Estado de México</p>
+		</footer>
 
-  <script src="/app.js"></script>
-</body>
+		<script src="/app.js"></script>
+	</body>
 </html>
